@@ -1,0 +1,61 @@
+.navbar {
+  height: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 26px;
+
+  background: white;
+  
+}
+
+.logo {
+  text-decoration: none;
+
+  font-size: 26px;
+  font-weight: 700;
+
+  color: #5b5ceb;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.try-btn {
+  border: none;
+
+  border-radius: 24px;
+
+  padding: 12px 26px;
+
+  background: #5b5ceb;
+  color: white;
+  font: 600 14px  "Inter", sans-serif;
+
+  cursor: pointer;
+}
+
+.logout-btn {
+  border: 1px solid #d32f2f;
+
+  border-radius: 12px;
+
+  padding: 12px 28px;
+
+  background: white;
+
+  color: #d32f2f;
+  font: 600 14px  "Inter", sans-serif;
+
+  cursor: pointer;
+}
+
+.navbar-container {
+  padding: 0 120px;
+  height: 90px;
+  background: #f5f7fb;
+}

@@ -1,0 +1,54 @@
+.referral-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.referral-table th {
+  text-align: left;
+
+  padding: 18px 22px;
+
+  background: #eef2f7;
+
+  color: #556987;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.referral-table td {
+  padding: 22px;
+
+  font-size: 16px;
+  color: #111827;
+
+  border: none;
+}
+
+.referral-table tbody tr {
+  cursor: pointer;
+}
+
+.referral-table tbody tr:nth-child(odd) {
+  background: #ffffff;
+}
+
+.referral-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.referral-table tbody tr:hover {
+  background: #eef3ff;
+}
+
+
+.clickable-row {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.referral-table td.profit{
+  color: #5b5ceb;
+  font-size: 16px;
+  font-weight: 600;
+}

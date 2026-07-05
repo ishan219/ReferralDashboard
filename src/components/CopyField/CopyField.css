@@ -1,0 +1,36 @@
+.copy-field{
+    flex:1;
+}
+
+.copy-label{
+    font-size: 13px;
+    font-weight: 600;
+    color: #7b8794;
+}
+
+.copy-box{
+    display:flex;
+    gap:10px;
+}
+
+.copy-box input{
+    flex:1;
+    padding:12px;
+    border-radius:8px;
+    background: #fafbff;
+    border: 1px solid #e5e9ff;
+    font-size: 17px;
+    font-weight: 500;
+    color: #111827;
+}
+
+.copy-box button{
+    width:90px;
+    border:none;
+    border-radius:8px;
+    background:#5B5CEB;
+    color:white;
+    cursor:pointer;    
+    font-size: 16px;
+    font-weight: 600;
+}
